@@ -1,5 +1,5 @@
 {
-  "spider": "./jar/aowu.jar;md5;dc6d6433008fb2f09b6ba75751a08591",
+  "spider": "./jar/aowu.jar;md5;88c8030abe7a46650902622c5538d09d",
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
